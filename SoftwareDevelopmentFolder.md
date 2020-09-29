@@ -1,0 +1,283 @@
+# Software Development Folder
+NiteLite: Safety Information Along Walking Routes Application
+
+## Table of Contents
+* Project Status Sheets
+* 1.0  Preliminary Project Proposal Document
+* 2.0  Proposal Document and Presentation Slides
+* [4  Software Development Plan](#4-Software-Development-Plan)
+* 4.1  Plan Introduction
+    * 4.1.1 Project Deliverables
+* 4.2      Project Resources
+    * 4.2.1    Hardware Resources
+    * 4.2.2    Software Resources
+* 4.3      Project Organization
+* 4.4      Project Schedule
+    * 4.4.1    PERT / GANTT Chart
+    * 4.4.2    Task / Resource Table
+* [5  Requirements Specification](#5-Requirements-Specification)
+* 5.1      Introduction
+* 5.2.     CSCI Component Breakdown
+* 5.3      Functional Requirements by CSC
+    * 5.3.1    Functional Requirement 1
+    *   .
+    *   .
+    *   .
+    * 5.3.n    Functional Requirement n
+* 5.4      Performance Requirements by CSC
+    * 5.4.1    Performance Requirement 1
+    *   .
+    *   .
+    *   .
+    * 5.4.n    Performance Requirement n
+* 5.5      Project Environment Requirements
+    * 5.5.1    Development Environment Requirements
+    * 5.5.2    Execution Environment Requirements
+* 6.0  Architectural Design Document
+* 6.1.     Introduction
+    * 6.1.1    System Objectives
+    * 6.1.2    Hardware, Software, and Human Interfaces
+* 6.2.     CSCI Descriptions
+    * 6.2.1    Concept of Execution
+    * 6.2.2    Interface Design
+        * 6.2.2.1  Interface Identification and Diagrams
+        * 6.2.2.2  Project Interactions
+* 6.3      Preliminary User Manual
+* 7.0  Detailed Design Specification
+* 7.1      Introduction
+* 7.2      Detailed Design Description
+    * 7.2.1    CSC 1 Descriptions
+        * 7.2.1.1  CSU 1 Description
+        *    .
+        *    .
+        *    .
+        * 7.2.1.n  CSU n Description
+    * 7.2.m    CSC m Descriptions
+        * 7.2.m.1  CSU 1 Description
+        *    .
+        *    .
+        *    .
+        * 7.2.m.n  CSU n Description
+* 7.3      Database CSU Design Description (if applicable)
+    * 7.3.1    CSU 1 Description
+    *    .
+    *    .
+    *    .
+    * 7.3.n    CSU n Description
+* 7.4      Detailed Interface Descriptions
+* 10.0  Testing
+* 10.1      Unit Test Plan
+    * 10.1.1    Unit Test Descriptions
+        * 10.1.1.1  Unit Test 1
+        *    .
+        *    .
+        *    .
+        * 10.1.1.n  Unit Test n
+    * 10.1.2    Unit Test Requirements Trace
+* 10.2      Integration Test Plan
+    * 10.2.1    Integration Test Descriptions
+        * 10.2.1.1  Integration Test 1
+        *  .
+        *  .
+        *  .
+        * 10.2.1.n  Integration Test n
+    * 10.2.2    Integration Test Requirements Trace
+* 11.0  Lessons Learned
+* 12.0  Document History
+* 13.0  Reviewer/Auditor Comments
+* 14.0  Notes
+
+## 1 Preliminary Project Proposal Document
+## 2 Proposal Document and Presentation Slides
+## 4  Software Development Plan
+### 4.1 Plan Introduction
+The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will provide users with information to make them feel safer while traveling their chosen routes. To do so, we will need to build a mobile application using React Native, store user data in Firebase, integrate the Google Maps API to provide a map interface and walking directions, and gather crime and walkability information to calculate the safest route for users. In addition, we will need to design a safety preference form for users creating NiteLite accounts to specify what they look for on a safe route. We will also allow users to store emergency contact information directly in the app.
+
+| Task | Completion Date |
+| --- | --- |
+| Front-end design and React setup | Week 6 |
+| App Skeleton | Week 7 |
+| Integrate Google Maps API| Week 8 |
+| Gather safety information from Crime-o-Meter and Walk Score APIs | Week 8 |
+| Modify routes with safety information | Week 9 |
+| Enable Firebase | Week 10 |
+| Create safety preference form | Week 11 |
+| Store user preferences in Firebase| Week 12 |
+| Enable calling from app | Week 13 |
+| Share route via Message | Week 14 |
+| Testing | Week 14 |
+
+
+### 4.1.1 Project Deliverables
+| Deliverable to Customer | Date |
+| --- | --- |
+| Map Interface | Week 8|
+| Map Interface with Aggregated Data | Week 8 |
+| User Sign-on with Preferences | Week 12 |
+| Store Call Emergency Contacts | Week 13 |
+| Share Route via Message | Week 14 |
+	
+## 4.2 Project Resources
+### 4.2.1 Hardware Resources
+- Development: MacBook 2.5 GHz Intel Core i5, Intel Iris Graphics 6100 1536 MB. Windows devices with Windows version: 10.0.16299.0
+- Execution: smartphone running Android or iOS
+
+### 4.2.2 Software Resources
+- VSCode Live Share, GitHub, Zenhub, React Native, Postman, Figma, Adobe XD, Redux, Google Drive,  Mocha/Jest, GitHub Wiki Pages
+
+## 4.3 Project Organization
+
+### 4.3.1     
+Talia: Front End Development and Design and Databases. Talia will be in charge of doing all of the designs for the mobile application interface. She has the most experience in the group doing design as well as front end development. She will also help out with full stack development and integration with the front end with the back end. 
+### 4.3.2     
+Lauren: Scrum Master and Backend Development: Lauren will take in Shanaya’s expertise with feature timelines and what features we need to build, and allocate the tasks using ZenHub to the four group members based on each member's expertise area. As Scrum Master, Lauren will also facilitate the weekly check ins for the development process. Lauren has experience working in backend development.
+### 4.3.3     
+Shanaya: Product Manager and Full Stack Development. Shanaya has leadership experience and intricately understands user journeys, pain points, and experience and will ensure that code created will satisfy our ideal user groups. Shanaya will add a high level user needs lens to the feature implementation. Shanaya also has experience with full stack development. 
+### 4.3.4
+Maya: Back End Development and Databases. She will be in charge of enabling Firebase and storing user data in a secure manner. She will also aid in incorporating the Google Maps API and modifying routes based on safety information. Maya has experience in developing with React and can offer expertise with building the mobile application.
+
+## 4.4 Project Schedule
+### 4.4.1 GANTT Chart
+![](images/GANTT.png)
+### 4.4.2 Task/Resource Table
+| Task | Resources |
+| --- | --- |
+| Map Interface | React app skeleton, request and track user current location, integration of Google Maps API, provide route from origin to destination | 
+| Map Interface with Aggregated Data | Integrate Crime-o-Meter and Walk Score APIs, given a destination modify route based on gathered data, provide warnings for unsafe spots on route, indicate safe spots, provide final route |
+| User Sign-on with Preferences | Incorporate sign-in feature with email address, create safety preference questionnaire, enable Firebase, store user profiles in Firebase, test that routes are created according to individual preferences |
+| Store Call Emergency Contacts | Create emergency contact field in profile, enable calling from app, add emergency call button on map navigation page |
+| Share Route via Message | Create message template for sharing routes, create link for google maps route, integrate with iMessage/SMS |
+
+
+## 5 Requirements Specification
+## 5.1 Plan Introduction
+### 5.1.1 Description of System
+The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will be displayed. NiteLite aims to provide users with information to make them feel safer while traveling their chosen routes. The use of React Native provides cross-platform functionality.The application consists of a firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Users will enter their desired destination through the home page, and upon pressing enter will be provided with at least one route with additional safety predictions about it. Route data consists of information like street level of lighting, open businesses along the route, any crime reportings that occured recently near or on the route, all based on a users indicated safety preferences. In addition, there is the option to update your safety preferences to include specific locations users want to include such as a friend or family members address, and users will be prompted to update their safety preferences when travelling to new locations.
+### 5.1.2 Document Overview
+This document is organized as follows.  Section 1 contains the  Preliminary Project Proposal Document, which details our overall intent for the project. Section 2 contains the Proposal Document and Presentation Slides, which is another, slightly more detailed version of a project proposal. Section 4 contains the Software Development Plan, which details deliverables and team roles. Section 5 contains the Requirements Specification, which lists the requirements of the product being built, divided up by sub-system. Section 6 contains Architectural Design Document, which discusses interface design, and relevant hardware and software. Section 7 contains the Detailed Design Specification, which covers CSCs and CSUs. Section 10 details Testing as it relates to our application. Section 11 is a reflective section on Lessons Learned. Section 12 describes the Document History throughout the development lifecycle of NiteLite. Section 13 includes the Reviewer and Auditor comments as necessary. Finally, Section 14 includes any relevant notes to the rest of the document. The following table defines the language used in specifying requirements in this document.  There are three levels of specification, only one of which constitutes and indicates an actual contractual, verifiable requirement.
+
+Document Definitions
+| Type | Definition |
+| --- | --- |
+| Shall | Expresses a mandatory provision.  Any deviations from these contractually imposed mandatory requirements require the approval of the NiteLite team (Maya Pegler-Gordon, Talia Bahar, Lauren Lindsey, Shanaya Nagendran) |
+| Should | Expresses non-mandatory provision. Unless required by other contract provisions, noncompliance with this requirement does not require NiteLite team approval and does not require documented technical substantiation. |
+| Will | Declaration of purpose such as a design goal.  Unless required by other contract provisions, noncompliance with this requirement does not require NiteLite team approval and does not require documented technical substantiation.|
+
+## 5.2 CSCI Component Breakdown
+### 5.2.1 React Front-end CSC
+- 5.2.1.1    Create Account Page - gathers email, name, and safety preferences
+- 5.2.1.2    Home Page - interactive map interface with ability to start navigation
+- 5.2.1.3    Account Preference Page - shows all account details and provides option 
+to modify
+- 5.2.1.4    Map Routing Page - starts navigation and capability to view step-by-step 
+directions, end navigation, and call an emergency contact
+- 5.2.1.5     	Map Icon Module -  displays icons of crowded areas, well-lit streets, and open establishments on or near a users route
+
+### 5.2.2 Database CSC
+- 5.2.2.1    User Module - stores basic information about a user
+- 5.2.2.2    Emergency Contacts - stores a users emergency contact information
+- 5.2.2.3    Account Preference - stores a users viewing preferences
+- 5.2.2.4    My Addresses - A place where users can store addresses that they feel safe at: this can be a friends house, or any other location. This data can be shown as an icon along the route map if they are walking near or by any of their addresses. 
+
+### 5.2.3    Server CSC
+- 5.2.3.1     	Google Maps API - General map information. Customizable to the theme of our application
+- 5.2.3.2     	Current Location Module -  Updates constantly with a users current location and sends information to the front end for display
+- 5.2.3.3     	Walk Score and Crime o meter API - These APIs will be called when a user inputs their destination route to display how safe an area is and how much crime there is
+- 5.2.3.4     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a number of their choice if they feel unsafe
+- 5.2.3.5     	Places Module - This module takes information from from the Google Places API and stores them so that they can “pop up” along a users route in case they have a specific location they want to stop at
+- 5.2.3.6     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a number of their choice if they feel unsafe
+
+## 5.3     	Functional Requirements by CSC
+### 5.3.1     	
+The Database subsystem shall be stored in Google Firebase.
+### 5.3.2     	
+The Database subsystem shall use JavaScript.
+### 5.3.3     	
+The Database subsystem shall store the data indicated from the user sign up quiz in the fire store.
+### 5.3.4     	
+The database subsystem shall utilize Redux to store the current state of the application and application UI. 
+### 5.3.5     	
+The Database subsystem shall store user-specified safe spots upon account creation.
+### 5.3.6     	
+The Database subsystem shall store the unsafe locations detected through API responses.
+### 5.3.7     	
+The Database subsystem shall store user current location when using the app.
+### 5.3.8     	
+The Server subsystem shall call on the Google Map API, the Crime-o-meter API, and the Walk Score API.
+### 5.3.9      	
+The Server subsystem shall use Google Maps API to render a mapping of a users surroundings, including relevant streets and walking paths.
+### 5.3.10      	
+The Server subsystem shall use the Google Maps API to gather information about “places” (restaurants, gas stations, bars) that lie along a user's route.
+### 5.3.11      	
+The Server subsystem shall use the Google Maps API to allow a user to pick their preference of map view from Default, Satellite, or Terrain.
+### 5.3.12      	
+The Server subsystem shall use the Google Maps Distance Matrix API to get data of the possible routes from a user's current location to their destination.
+### 5.3.13      	
+The Server subsystem shall use the Crime-o-meter API when a user is initially inputting their destination, and is used to dictate whether there is a low/medium/high crime rate along the route.
+### 5.3.14      	
+The Server subsystem shall use the Walk Score API to take in a user's current address, or location in longitude and latitude, to output a Walk Score and description of the area.
+### 5.3.15      	
+The Server subsystem shall use the information from both the Crime-o-meter API and the Walk Score API. It will be combined and prioritized such that it can be presented to the user in a succinct and clean manner. 
+### 5.3.16      	
+The User Interface shall be displayed on mobile applications running on iOS or Android.
+### 5.3.17      	
+The User Interface shall ask a user for their desired phone number to contact in case of emergency.
+### 5.3.18      	
+The User Interface shall present the user with a quiz upon registering to indicate whether or not they want to see data on police stations, open businesses, and crime rates, and addresses of safe locations along their route.
+### 5.3.19      	
+The User Interface shall display a map from the Google Maps API to indicate a route from a users current location to their destination. 
+### 5.3.20      	
+The User Interface shall provide information along the route about safety variables that allow the user to have more knowledge about their route.
+### 5.3.21     	
+The User Interface shall give direction information at the top of the screen, indicating where a user needs to turn next to get to their destination.
+### 5.3.22      	
+The User Interface shall display an overview screen after the user inputs a destination, where they can see a map of their walking path, large gatherings of people, and the level of crime along the path.
+### 5.3.23   	
+The User Interface shall be coded in JavaScript, using React Native.
+## 5.3.24      
+The User Interface shall indicate user defined safe spots on the map as markers to supply users with quick redirection.
+
+## 5.4 Performance Requirements by CSC
+### 5.4.1     
+Maximum open application load time should be no more than 10 seconds
+### 5.4.2     
+When a user calls their emergency number, it should take no longer than 5 seconds to begin the dialing process 
+### 5.4.3     
+The safest route should be displayed in under 1 minute after a user enters their query
+### 5.4.4     
+A users location on the application should be updated every 3 seconds
+### 5.4.5     
+The application should provide redirection directions if a user turns down a wrong road within 100 feet of making the mistake
+### 5.4.6     
+Pulling user data from Firebase should take no longer than 2 seconds
+### 5.4.7     
+The general safety rating of a path should be displayed no more than 1 second after the initial route loads
+### 5.4.8     
+The “icons” of safe locations, well-lit areas, and highly populated areas should be displayed when a user is within 0.25 miles of the longitude and latitude
+### 5.4.9     
+When a user comes within radius to a safe location, the icon should display within 5 seconds
+### 5.4.10     
+The load time of the preferences page should take no more than 5 seconds
+
+
+## 5.5 Project Environment Requirements
+### 5.5.1 Hardware Requirements
+- Processor: 2.5 GHz Intel Core i5
+- Hard Drive Space: 10MB
+- RAM: 8GB
+- Display: 800x800
+
+### 5.5.2 Software Requirements
+- Operating System: MacOS or Windows
+- Compiler: JavaScript and other programming languages 
+- Graphics: Figma, AdobeXD, Redux
+- Application: React, Expo
+
+## 6 Architectural Design Document
+## 7 Detailed Design Specification
+## 10 Testing
+## 11 Lessons Learned
+## 12 Document History
+## 13 Reviewer/Auditor Comments
+## 14 Notes
+
