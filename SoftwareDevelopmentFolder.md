@@ -165,27 +165,39 @@ Document Definitions
 
 ## 5.2 CSCI Component Breakdown
 ### 5.2.1 React Front-end CSC
-- 5.2.1.1    Create Account Page - gathers email, name, and safety preferences
-- 5.2.1.2    Home Page - interactive map interface with ability to start navigation
-- 5.2.1.3    Account Preference Page - shows all account details and provides option 
-to modify
-- 5.2.1.4    Map Routing Page - starts navigation and capability to view step-by-step 
-directions, end navigation, and call an emergency contact
-- 5.2.1.5     	Map Icon Module -  displays icons of crowded areas, well-lit streets, and open establishments on or near a users route
+- 5.2.1.1    Launch Screen
+- 5.2.1.2    Log In Form 
+- 5.2.1.3    Sign Up Form - gathers email, name, and safety preferences
+- 5.2.1.4    Home Page - interactive map interface with ability to start navigation
+- 5.2.1.5    Home Page Map
+- 5.2.1.6    Home Page Menu(s) 
+- 5.2.1.7    Home Page Search Bar 
+- 5.2.1.8    Account Preference Page - shows all account details and provides option to modify
+- 5.2.1.9    Routing Page - starts navigation and capability to view step-by-step directions, end navigation, and call an emergency contact
+- 5.2.1.10   Routing Page Route Input Form - users can enter point A and B from which they want directions from/to 
+- 5.2.1.11   Routing Page Safety Metrics  -  displays how many safe points, open businesses, etc. lie on the suggested route 
+- 5.2.1.12   Routing Page Map -  displays icons of crowded areas, well-lit streets, and open establishments on or near a users route
+- 5.2.1.13   Navigation Page - starts navigation and capability to view step-by-step directions, end navigation, and call an emergency contact
+- 5.2.1.14   Navigation Page Map -  displays icons of crowded areas, well-lit streets, and open establishments on or near a users route
 
 ### 5.2.2 Database CSC
 - 5.2.2.1    User Module - stores basic information about a user
 - 5.2.2.2    Emergency Contacts - stores a users emergency contact information
-- 5.2.2.3    Account Preference - stores a users viewing preferences
-- 5.2.2.4    My Addresses - A place where users can store addresses that they feel safe at: this can be a friends house, or any other location. This data can be shown as an icon along the route map if they are walking near or by any of their addresses. 
+- 5.2.2.3    Account Preference - stores a user's viewing preferences
+- 5.2.2.4    My Addresses - A place where users can store addresses that they feel safe at: this can be a friends house, or any other 
+             location. This data can be shown as an icon along the route map if they are walking near or by any of their addresses. 
 
 ### 5.2.3    Server CSC
 - 5.2.3.1     	Google Maps API - General map information. Customizable to the theme of our application
 - 5.2.3.2     	Current Location Module -  Updates constantly with a users current location and sends information to the front end for display
-- 5.2.3.3     	Walk Score and Crime o meter API - These APIs will be called when a user inputs their destination route to display how safe an area is and how much crime there is
-- 5.2.3.4     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a number of their choice if they feel unsafe
-- 5.2.3.5     	Places Module - This module takes information from from the Google Places API and stores them so that they can “pop up” along a users route in case they have a specific location they want to stop at
-- 5.2.3.6     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a number of their choice if they feel unsafe
+- 5.2.3.3     	Walk Score and Crime o meter API - These APIs will be called when a user inputs their destination route to display how safe an 
+                area is and how much crime there is
+- 5.2.3.4     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a 
+                number of their choice if they feel unsafe
+- 5.2.3.5     	Places Module - This module takes information from from the Google Places API and stores them so that they can “pop up” along 
+                a users route in case they have a specific location they want to stop at
+- 5.2.3.6     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a 
+                number of their choice if they feel unsafe
 
 ## 5.3     	Functional Requirements by CSC
 ### 5.3.1     	
@@ -258,7 +270,6 @@ The “icons” of safe locations, well-lit areas, and highly populated areas sh
 When a user comes within radius to a safe location, the icon should display within 5 seconds
 ### 5.4.10     
 The load time of the preferences page should take no more than 5 seconds
-
 
 ## 5.5 Project Environment Requirements
 ### 5.5.1 Hardware Requirements
