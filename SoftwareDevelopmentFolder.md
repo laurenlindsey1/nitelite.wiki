@@ -43,6 +43,22 @@ NiteLite: Safety Information Along Walking Routes Application
         * 6.2.2.1  Interface Identification and Diagrams
         * 6.2.2.2  Project Interactions
 * 6.3      Preliminary User Manual
+    * 6.3.1 Installing the software
+    * 6.3.2 Start the software 
+    * 6.3.3 Stop the software
+    * 6.3.4 Using the software
+        * 6.3.4.1 Logging in for the first time
+        * 6.3.4.2 Setting up your preferences
+        * 6.3.4.3 Mapping to a destination
+        * 6.3.4.4 Interpreting the map information
+        * 6.3.4.5 Updating your user preferences
+        * 6.3.4.6 Changing your destination
+    * 6.3.5 Uninstalling the software
+    * 6.3.6 Troubleshooting
+        * 6.3.6.1 Unable to Login?
+        * 6.3.6.2 Need to update your preferences?
+        * 6.3.6.3 Feel unsafe and need to call for help?
+        * 6.3.6.4 Other
 * 7.0  Detailed Design Specification
 * 7.1      Introduction
 * 7.2      Detailed Design Description
@@ -303,6 +319,59 @@ The application consists of a Firebase backend, utilizing Redux to manage applic
 - 6.2.2.1  Interface Identification and Diagrams
 - 6.2.2.2  Project Interactions
 ## 6.3 Preliminary User Manual
+
+### 6.3.1 Installing the software
+To install the software, close the React app Github repository on your computer. Install the Expo app on your mobile device. 
+
+### 6.3.2 Start the software execution
+To start the software, navigate to the folder where the Github repository has been cloned. Run `npm start` or `expo start`. Expo will open up a tab in an internet browser window with a QR Code. Scan the QR code with your mobile device. The Expo app will open with the most recent version of the application.
+
+### 6.3.3 Stop the software
+To stop the software, simply close the app. This navigation application will not run in the background on your mobile device like Google or Apple Maps do. 
+
+### 6.3.4 Using the software 
+### 6.3.4.1 Logging in for the first time
+If you are a new user, you will select a username for your profile, and your profile is connected to an email and secured by a password. When you sign up for the first time, you will receive an email confirmation of your profile. After, you will be given the chance to indicate your safety preferences. 
+
+If you are a returning user, you will log in with your username and password. 
+![](images/sign_in_login.jpeg)
+
+### 6.3.4.2 Setting up your preferences
+Setting your preferences allows the application to tailor your safest route based off of your preferences. The "What makes you feel safe when walking?" question will allow the app to prioritize routes with the most of what you have selected from "Open Businesses, Police Stations, Busy Sidewalks". We understand different users have different definitions of safety, and we hope to solve this problem by setting user preferences. The next question allows you to enter the addresses of places you define as safe zones. This can be a friends house, your college campus, or a gas station or late night diner that you are familiar with. When you select these addresses and you are walking on a route near those destinations, they will be highlighted on the map. The final question allows you to set up emergency contacts that can be called if you indicate you feel you are in danger while on your way to your destination. This can be 911, or a trusted friend or family member.
+![](images/user_pref_mock.jpeg)
+
+### 6.3.4.3 Mapping to a destination
+To map to a destination, click on the search bar and begin typing in a destination. This can be the name of a place, or an address. You can see the route and click "Start" to start receiving directions. 
+
+### 6.3.4.4 Interpreting the map information
+When you first input a destination, you will see a low/medium/high score of how safe a route is. This is an aggregate score based off of crime rates in that area. While on the way to your destination, there will be many icons that pop up along the route for additional information. An icon of a police officer indicates a police station. An icon of a business building indicates an open business. An icon of many people indicates there is a busy street. If you see a light bulb, it means that that area is well lit with streetlights. The directions at the top of the screen will show you where to go, which are synced with the map, which is constantly updated with your current location.
+
+### 6.3.4.5 Updating your user preferences
+To update your preferences, click on the menu bar and "User Settings". Here you can update the settings you have set prior, they will be automatically saved. 
+![](images/user_pref_mock_update.jpeg)
+
+### 6.3.4.6 Changing your destination
+To change your destination, click the "X" button on the lower corner of the screen while the directions are active. You will receive a confirmation to end current routing and you will then be able to input a new destination to route to.
+
+### 6.3.5 Uninstalling the software
+To "uninstall the software" you can remove the Github folder from your computer, or delete the Expo app. 
+
+### 6.3.6 Troubleshooting
+### 6.3.6.1 Unable to Login?
+Select the "Help" button at the bottom of the log in page. You will be prompted to enter your email used to create the account. You will receive an email to that account with your username and a link to reset your password.
+
+### 6.3.6.2 Need to update your preferences?
+Click on the menu bar and select "user preferences". These are automatically saved and can be updated at any time. 
+
+### 6.3.6.3 Feel unsafe and need to call for help?
+If you are in the process of going to your destination and you feel unsafe for any reason to the point where you would like to call your emergency contact, click on the phone icon in the lower area of the screen. This will present you with a confirmation of making a phone call and your phone will make a call to your emergency contact. 
+
+### 6.3.6.4 Other
+If you're still having trouble with using our app, feel free to contact a member of our development team:
+[Talia Bahar](mailto:tbahar@lion.lmu.edu),
+[Lauren Lindsey](mailto:llindse3@lion.lmu.edu),
+[Shanaya Nagendran](mailto:snagendr@lion.lmu.edu), and
+[Maya Pegler-Gordon](mailto:mpeglerg@lion.lmu.edu)
 
 ## 7 Detailed Design Specification
 ## 10 Testing
