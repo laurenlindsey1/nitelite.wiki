@@ -33,7 +33,7 @@ NiteLite: Safety Information Along Walking Routes Application
 * 5.5      Project Environment Requirements
     * 5.5.1    Development Environment Requirements
     * 5.5.2    Execution Environment Requirements
-* 6.0  Architectural Design Document
+* [6  Architectural Design Document](#6-Architectural-Design-Document)
 * 6.1.     Introduction
     * 6.1.1    System Objectives
     * 6.1.2    Hardware, Software, and Human Interfaces
@@ -89,7 +89,7 @@ NiteLite: Safety Information Along Walking Routes Application
 
 ## 1 Preliminary Project Proposal Document
 ## 2 Proposal Document and Presentation Slides
-## 4  Software Development Plan
+## 4 Software Development Plan
 ### 4.1 Plan Introduction
 The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will provide users with information to make them feel safer while traveling their chosen routes. To do so, we will need to build a mobile application using React Native, store user data in Firebase, integrate the Google Maps API to provide a map interface and walking directions, and gather crime and walkability information to calculate the safest route for users. In addition, we will need to design a safety preference form for users creating NiteLite accounts to specify what they look for on a safe route. We will also allow users to store emergency contact information directly in the app.
 
@@ -285,6 +285,25 @@ The load time of the preferences page should take no more than 5 seconds
 - Application: React, Expo
 
 ## 6 Architectural Design Document
+## 6.1 Introduction
+This document provides the architectural setup for the software in the NiteLite app. The app provides information about safe walking routes for vulnerable groups through an interactive map. Users will have the capability to provide preferences for the routes generated and customize their route by navigating to safe places nearby.
+### 6.1.1 System Objectives
+The application consists of a Firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Firebase will also store a user's safety preferences including addresses and types of locations that make them feel safe. These preferences will be used when returning route data which consists of information like a street's lighting level, open businesses along the route, and any crime reports that occurred recently near or on the route.
+
+### 6.1.2 Hardware, Software, and Human Interfaces
+### 6.1.2.1 Human Interfaces
+- Smartphone with Android or iOS operating system
+### 6.1.2.2 Hardware
+- Wireless Networking
+### 6.1.2.3 Software
+- Location-dependent software
+## 6.2 CSCI Descriptions
+### 6.2.1 Concept of Execution
+### 6.2.2 Interface Design
+- 6.2.2.1  Interface Identification and Diagrams
+- 6.2.2.2  Project Interactions
+## 6.3 Preliminary User Manual
+
 ## 7 Detailed Design Specification
 ## 10 Testing
 ## 11 Lessons Learned
