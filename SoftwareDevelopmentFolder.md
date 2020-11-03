@@ -317,7 +317,16 @@ The application consists of a Firebase backend, utilizing Redux to manage applic
 ### 6.2.1 Concept of Execution
 ### 6.2.2 Interface Design
 - 6.2.2.1  Interface Identification and Diagrams
+
 - 6.2.2.2  Project Interactions
+Once new users complete the sign-up form and set up their safety preferences their data will be stored in our firebase database. This data will be utilized to customize a user's generated route when users request a route after inputting their current location and walking destination.
+
+Returning users will use the log-in form which will pull up the user's profile in firebase granting them access to the app.
+
+Users can edit their safety preferences in the User Settings page which would trigger the information in firebase to update as well. 
+
+When users search for a route their current location, walking destination, and safety preferences will be sent to the Google Maps API which will generate a route for the users to take. Route guidance will commence once the user confirms the route. The user's geolocation will track their route progress and upon reaching their destination the guidance will terminate.  
+
 ## 6.3 Preliminary User Manual
 
 ### 6.3.1 Installing the software
