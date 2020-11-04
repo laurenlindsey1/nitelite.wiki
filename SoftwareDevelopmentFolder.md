@@ -317,6 +317,8 @@ The application consists of a Firebase backend, utilizing Redux to manage applic
 
 6.1.2.5 React Native mobile user interface with modular components
 
+6.1.2.6 Expo app installed on mobile device to run application
+
 ## 6.2 CSCI Descriptions
 ### 6.2.1 Concept of Execution
 
