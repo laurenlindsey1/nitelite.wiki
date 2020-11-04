@@ -297,7 +297,7 @@ The load time of the preferences page should take no more than 5 seconds
 ### 5.5.2 Software Requirements
 - Operating System: MacOS or Windows
 - Compiler: JavaScript and other programming languages 
-- Graphics: Figma, AdobeXD, Redux
+- Graphics: Sketch, Invision, Redux
 - Application: React, Expo
 
 ## 6 Architectural Design Document
@@ -315,8 +315,21 @@ The application consists of a Firebase backend, utilizing Redux to manage applic
 - Location-dependent software
 ## 6.2 CSCI Descriptions
 ### 6.2.1 Concept of Execution
+
+[UML Use Case Diagram](https://imgur.com/bKSkSbF)
+
+Use Case 1: User wants to update their safety preferences. 
+- So they navigate to the User preferences page and make the needed additions and removals which would then be reflected in Firebase.
+
+Use Case 2: User feels unsafe along their route and no safe spots are nearby or open businesses are nearby.
+- So they call their emergency contact quickly through the app.
+
+Use Case 3: User wants to find the most-lit and populated path from point A to B. 
+- They input their desired travel locations or select one of their saved routes triggering the Google Maps API to take in the location information along with the user's preferences to generate a "safe" route. 
+
+
 ### 6.2.2 Interface Design
-- 6.2.2.1  Interface Identification and Diagrams
+### 6.2.2.1  Interface Identification and Diagrams
 
 |Log In Screen | Sign Up Screen | Home/Map Screen | Generated Route Screen | Route Guidance Screen | User Settings Screen | Firebase |
 | --- | --- | --- | --- | --- | --- | --- |
