@@ -307,12 +307,16 @@ This document provides the architectural setup for the software in the NiteLite 
 The application consists of a Firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Firebase will also store a user's safety preferences including addresses and types of locations that make them feel safe. These preferences will be used when returning route data which consists of information like a street's lighting level, open businesses along the route, and any crime reports that occurred recently near or on the route.
 
 ### 6.1.2 Hardware, Software, and Human Interfaces
-### 6.1.2.1 Human Interfaces
-- Smartphone with Android or iOS operating system
-### 6.1.2.2 Hardware
-- Wireless Networking
-### 6.1.2.3 Software
-- Location-dependent software
+6.1.2.1 Smartphone with Android or iOS operating system
+
+6.1.2.2 Resistive touch screen
+
+6.1.2.3 Wireless Networking with access to cellular data or wireless internet
+
+6.1.2.4 Location-dependent software with capacity to be live updated
+
+6.1.2.5 React Native mobile user interface with modular components
+
 ## 6.2 CSCI Descriptions
 ### 6.2.1 Concept of Execution
 
@@ -375,6 +379,7 @@ When you first input a destination, you will see a low/medium/high score of how 
 
 ### 6.3.4.5 Updating your user preferences
 To update your preferences, click on the menu bar and "User Settings". Here you can update the settings you have set prior, they will be automatically saved. 
+
 ![](images/user_pref_mock_update.jpeg)
 
 ### 6.3.4.6 Changing your destination
