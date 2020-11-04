@@ -341,7 +341,7 @@ Use Case 3: User wants to find the most-lit and populated path from point A to B
 | --- | --- | --- | --- | --- | --- | --- |
 |Verifies if user exists in firebase upon form completion.| Creates a new user in firebase and sets up safety preferences for future Google Maps API usage upon form completion. | Users can use the search bar to look up their walking destination or choose from one of their saved routes within the swipe-up menu. | Presents user with their requested route. Displays crime, lighting levels, and open businesses along suggested route. Route guidance begins once user presses button to confirm route. | Uses user's geolocation to track route progress. Displays user-defined"Safe Spots" on map as well as open businesses in case users need to divert from route to a safer location. Displays emergency button that would dial a user's emergency contact when pressed. Users can also end their route manually from this screen, else upon reaching their destination the route will auto terminate taking users back to the home screen. | User can update their safety preferences here which would trigger firebase to also update. | Stores users log-in information for verification and safety preferences for Google Maps API use. |
 
-- 6.2.2.2  Project Interactions
+### 6.2.2.2  Project Interactions
 
 Once new users complete the sign-up form and set up their safety preferences their data will be stored in our firebase database. This data will be utilized to customize a user's generated route when users request a route after inputting their current location and walking destination.
 
