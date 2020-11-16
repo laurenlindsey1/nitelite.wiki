@@ -59,7 +59,7 @@ NiteLite: Safety Information Along Walking Routes Application
         * 6.3.6.2 Need to update your preferences?
         * 6.3.6.3 Feel unsafe and need to call for help?
         * 6.3.6.4 Other
-* 7.0  Detailed Design Specification
+* [7  Detailed Design Specification](#7-Detailed-Design-Specification)
 * 7.1      Introduction
 * 7.2      Detailed Design Description
     * 7.2.1    CSC 1 Descriptions
@@ -408,6 +408,30 @@ If you're still having trouble with using our app, feel free to contact a member
 [Maya Pegler-Gordon](mailto:mpeglerg@lion.lmu.edu)
 
 ## 7 Detailed Design Specification
+## 7.1      Introduction
+## 7.2      Detailed Design Description
+### 7.2.1    CSC 1 Descriptions
+### 7.2.1.1  CSU 1 Description
+                           .
+                           .
+                           .
+### 7.2.1.n  CSU n Description
+
+                <similar sections for all CSCs 1 through m-1>
+
+### 7.2.m    CSC m Descriptions
+### 7.2.m.1  CSU 1 Description
+                           .
+                           .
+                           .
+### 7.2.m.n  CSU n Description
+## 7.3      Database CSU Design Description (if applicable)
+### 7.3.1    CSU 1 Description
+                           .
+                           .
+                           .
+### 7.3.n    CSU n Description
+## 7.4      Detailed Interface Descriptions
 ## 10 Testing
 ## 11 Lessons Learned
 ## 12 Document History
