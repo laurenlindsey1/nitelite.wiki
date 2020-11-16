@@ -408,30 +408,43 @@ If you're still having trouble with using our app, feel free to contact a member
 [Maya Pegler-Gordon](mailto:mpeglerg@lion.lmu.edu)
 
 ## 7 Detailed Design Specification
-## 7.1      Introduction
-## 7.2      Detailed Design Description
-### 7.2.1    CSC 1 Descriptions
-### 7.2.1.1  CSU 1 Description
-                           .
-                           .
-                           .
-### 7.2.1.n  CSU n Description
+## 7.1       Introduction
+This document provides the detailed descriptions of each software component developed for the NiteLite mobile application. For each of our CSCs (React Front-End, Database, Server), details of their design and module structure will be described.
 
-                <similar sections for all CSCs 1 through m-1>
+## 7.2       Detailed Design Description
+The following sections contain the descriptions of the details of the design of the NiteLite CSCI. The design is systematically described in terms of the CSCs for the project and the CSUs for each CSC.
 
-### 7.2.m    CSC m Descriptions
-### 7.2.m.1  CSU 1 Description
-                           .
-                           .
-                           .
-### 7.2.m.n  CSU n Description
-## 7.3      Database CSU Design Description (if applicable)
-### 7.3.1    CSU 1 Description
-                           .
-                           .
-                           .
-### 7.3.n    CSU n Description
-## 7.4      Detailed Interface Descriptions
+### 7.2.1    React Front-End CSC Descriptions
+The React front-end will consist of an account setup flow, a map view home page that allows users to get directions, a navigation module that visually displays step-by-step directions, and an account preferences page to modify preferences. The information gathered during the account setup process will be modifiable by users on the account preferences page at any point after their initial account setup. (diagram to show this relationship here) 
+
+When a user inputs an origin and destination, this information will be used to display the safest walking directions in the navigation module. (diagram with this relationship)
+<!--- Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) --->
+
+### 7.2.1.1  Account Setup Module
+This module will be displayed when a user first uses the application. It will prompt the user for information such as phone number, safety preferences, emergency contacts, and safe spot addresses. Emergency contacts and safe spots will then be saved as they are entered.
+### 7.2.1.2  Map View Module
+This 'Map' module will display an interactive map interface centered at the users current location using the Google Maps API. An overlayed 'MapModal' component will prompt the user for origin and destination locations using the 'ModalSearchBar' component. When the directions are returned from the Google Maps Directions API, a birds-eye-view route will be overlayed on top of the map.
+### 7.2.1.3  Map Navigation Module
+The 'MapDirections' component will provide a list of step-by-step directions to route the user from their inputted origin to their destination. By utilizing the react-native-maps package and MapBox, a visual route will be produced. The map will also contain markers for a user's inputted safe spots, open businesses along their route, and the walk score of streets around them.
+### 7.2.1.3  Account Preferences Module
+The account preferences module is populated with the phone number associated with the user's NiteLite account, emergency contacts, safe spot addresses, and safety preferences gathered during account setup. Each of these fields are modifiable by the user on the account preferences page and changes made will be reflected in the Firebase server.
+
+### 7.2.2    Server CSC Descriptions
+<!--- Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) --->
+
+### 7.2.2.1  Map Directions Module
+### 7.2.2.2  Walk Score Module
+### 7.2.2.3  Emergency Call Module
+
+## 7.3       Database CSU Design Description
+<!--- Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) --->
+
+### 7.3.1    User Information Module
+### 7.3.2    Emergency Contacts Module
+### 7.3.2    Safe Spots Module
+### 7.3.2    Account Preferences Module
+
+## 7.4       Detailed Interface Descriptions
 ## 10 Testing
 ## 11 Lessons Learned
 ## 12 Document History
