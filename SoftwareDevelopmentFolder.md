@@ -408,12 +408,17 @@ If you're still having trouble with using our app, feel free to contact a member
 [Maya Pegler-Gordon](mailto:mpeglerg@lion.lmu.edu)
 
 ## 6.4      Database Design and Description
-The database used for this application includes crime, streetlight location, and construction zone data. Given a user's origin and destination locations, the database will be queried in order to provide information for NiteLite users about the safety of their route. This information will then be displayed on the map navigation page when a user selects a route.
+NiteLite will use Firebase to store user account information and safety preferences. When a user creates a NiteLite account, their information will be passed to Firebase where it will be able to be changed by the user at any time. The database used for the safety aspects of the application includes crime, streetlight location, and construction zone data. Given a user's origin and destination locations, the database will be queried in order to provide information for NiteLite users about the safety of their route. This information will then be displayed on the map navigation page when a user selects a route.
 
 ### 6.4.1   Database Design ER Diagram
 ### 6.4.2   Database Access
-The database will be accessed by using MongoDB in conjunction with our React server.
+Firebase will be accessed using Redux incorporated into our React Native application. Using authentication, when a user creates a NiteLite account, their information and safety preferences will be stored in Firebase and if a user modifies their information, this database will be updated in real time.
+
+The safety database will be accessed by using MongoDB in conjunction with Redux to be used by our React app. When a user's origin and destination are selected, our server will query the database for crime, streetlight, and construction zone data along the calculated route. MongoDB's Realm database system will work with our Redux server to provide this information.
 ### 6.4.3   Database Security
+Firebase has many security measures already incorporated to protect sensitive user information and block individuals from being able to access another user's data. By using this established database service, we will not have to take any further measures to protect this information.
+
+The safety database will be protected from tampering and will not be modifiable by any users. The information provided is already publicly accessible, so there are no concerns about displaying crime, streetlight, or construction data to NiteLite users.
 
 ## 7 Detailed Design Specification
 ## 7.1       Introduction
