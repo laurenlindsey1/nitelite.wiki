@@ -407,6 +407,14 @@ If you're still having trouble with using our app, feel free to contact a member
 [Shanaya Nagendran](mailto:snagendr@lion.lmu.edu), and
 [Maya Pegler-Gordon](mailto:mpeglerg@lion.lmu.edu)
 
+## 6.4      Database Design and Description
+The database used for this application includes crime, streetlight location, and construction zone data. Given a user's origin and destination locations, the database will be queried in order to provide information for NiteLite users about the safety of their route. This information will then be displayed on the map navigation page when a user selects a route.
+
+### 6.4.1   Database Design ER Diagram
+### 6.4.2   Database Access
+The database will be accessed by using MongoDB in conjunction with our React server.
+### 6.4.3   Database Security
+
 ## 7 Detailed Design Specification
 ## 7.1       Introduction
 This document provides the detailed descriptions of each software component developed for the NiteLite mobile application. For each of our CSCs (React Front-End, Database, Server), details of their design and module structure will be described.
