@@ -144,11 +144,11 @@ The NiteLite mobile application is a React Native based phone app, consisting of
 ## 4.3 Project Organization
 
 ### 4.3.1     
-Talia: Front End Development and Design and Databases. Talia will be in charge of doing all of the designs for the mobile application interface. She has the most experience in the group doing design as well as front end development. She will also help out with full stack development and integration with the front end with the back end. 
+Talia: Front End Development and Design and Databases. Talia will be in charge of doing all of the designs for the mobile application interface. She has the most experience in the group doing design as well as front-end development. She will also help out with full-stack development and integration with the front end with the back end. 
 ### 4.3.2     
-Lauren: Scrum Master and Backend Development: Lauren will take in Shanaya’s expertise with feature timelines and what features we need to build, and allocate the tasks using ZenHub to the four group members based on each member's expertise area. As Scrum Master, Lauren will also facilitate the weekly check ins for the development process. Lauren has experience working in backend development.
+Lauren: Scrum Master and Backend Development: Lauren will take in Shanaya’s expertise with feature timelines and what features we need to build, and allocate the tasks using ZenHub to the four group members based on each member's expertise area. As Scrum Master, Lauren will also facilitate the weekly check-ins for the development process. Lauren has experience working in backend development.
 ### 4.3.3     
-Shanaya: Product Manager and Full Stack Development. Shanaya has leadership experience and intricately understands user journeys, pain points, and experience and will ensure that code created will satisfy our ideal user groups. Shanaya will add a high level user needs lens to the feature implementation. Shanaya also has experience with full stack development. 
+Shanaya: Product Manager and Full Stack Development. Shanaya has leadership experience and intricately understands user journeys, pain points, and experience and will ensure that the code created will satisfy our ideal user groups. Shanaya will add a high-level user needs lens to the feature implementation. Shanaya also has experience with full-stack development. 
 ### 4.3.4
 Maya: Back End Development and Databases. She will be in charge of enabling Firebase and storing user data in a secure manner. She will also aid in incorporating the Google Maps API and modifying routes based on safety information. Maya has experience in developing with React and can offer expertise with building the mobile application.
 
@@ -168,9 +168,9 @@ Maya: Back End Development and Databases. She will be in charge of enabling Fire
 ## 5 Requirements Specification
 ## 5.1 Plan Introduction
 ### 5.1.1 Description of System
-The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will be displayed. NiteLite aims to provide users with information to make them feel safer while traveling their chosen routes. The use of React Native provides cross-platform functionality.The application consists of a firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Users will enter their desired destination through the home page, and upon pressing enter will be provided with at least one route with additional safety predictions about it. Route data consists of information like street level of lighting, open businesses along the route, any crime reportings that occured recently near or on the route, all based on a users indicated safety preferences. In addition, there is the option to update your safety preferences to include specific locations users want to include such as a friend or family members address, and users will be prompted to update their safety preferences when travelling to new locations.
+The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will be displayed. NiteLite aims to provide users with information to make them feel safer while traveling their chosen routes. The use of React Native provides cross-platform functionality. The application consists of a firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Users will enter their desired destination through the home page, and upon pressing enter will be provided with at least one route with additional safety predictions about it. Route data consists of information like street level of lighting, open businesses along the route, any crime reportings that occurred recently near or on the route, all based on a user's indicated safety preferences. In addition, there is the option to update your safety preferences to include specific locations users want to include such as a friend or family member's address, and users will be prompted to update their safety preferences when traveling to new locations.
 ### 5.1.2 Document Overview
-This document is organized as follows.  Section 1 contains the  Preliminary Project Proposal Document, which details our overall intent for the project. Section 2 contains the Proposal Document and Presentation Slides, which is another, slightly more detailed version of a project proposal. Section 4 contains the Software Development Plan, which details deliverables and team roles. Section 5 contains the Requirements Specification, which lists the requirements of the product being built, divided up by sub-system. Section 6 contains Architectural Design Document, which discusses interface design, and relevant hardware and software. Section 7 contains the Detailed Design Specification, which covers CSCs and CSUs. Section 10 details Testing as it relates to our application. Section 11 is a reflective section on Lessons Learned. Section 12 describes the Document History throughout the development lifecycle of NiteLite. Section 13 includes the Reviewer and Auditor comments as necessary. Finally, Section 14 includes any relevant notes to the rest of the document. The following table defines the language used in specifying requirements in this document.  There are three levels of specification, only one of which constitutes and indicates an actual contractual, verifiable requirement.
+This document is organized as follows.  Section 1 contains the  Preliminary Project Proposal Document, which details our overall intent for the project. Section 2 contains the Proposal Document and Presentation Slides, which is another, slightly more detailed version of a project proposal. Section 4 contains the Software Development Plan, which details deliverables and team roles. Section 5 contains the Requirements Specification, which lists the requirements of the product being built, divided up by sub-system. Section 6 contains the Architectural Design Document, which discusses interface design, and relevant hardware and software. Section 7 contains the Detailed Design Specification, which covers CSCs and CSUs. Section 10 details Testing as it relates to our application. Section 11 is a reflective section on Lessons Learned. Section 12 describes the Document History throughout the development lifecycle of NiteLite. Section 13 includes the Reviewer and Auditor comments as necessary. Finally, Section 14 includes any relevant notes to the rest of the document. The following table defines the language used in specifying requirements in this document.  There are three levels of specification, only one of which constitutes and indicates an actual contractual, verifiable requirement.
 
 Document Definitions
 | Type | Definition |
@@ -184,11 +184,11 @@ Document Definitions
 - 5.2.1.1    Launch Screen
 - 5.2.1.2    Log In Form 
 - 5.2.1.3    Sign Up Form - gathers email, name, and safety preferences
-- 5.2.1.4    Home Page - interactive map interface with ability to start navigation
+- 5.2.1.4    Home Page - interactive map interface with the ability to start navigation
 - 5.2.1.5    Home Page Map
 - 5.2.1.6    Home Page Menu(s) 
 - 5.2.1.7    Home Page Search Bar 
-- 5.2.1.8    Account Preference Page - shows all account details and provides option to modify
+- 5.2.1.8    Account Preference Page - shows all account details and provides the option to modify
 - 5.2.1.9    Routing Page - starts navigation and capability to view step-by-step directions, end navigation, and call an emergency contact
 - 5.2.1.10   Routing Page Route Input Form - users can enter point A and B from which they want directions from/to 
 - 5.2.1.11   Routing Page Safety Metrics  -  displays how many safe points, open businesses, etc. lie on the suggested route 
@@ -200,19 +200,18 @@ Document Definitions
 - 5.2.2.1    User Module - stores basic information about a user
 - 5.2.2.2    Emergency Contacts - stores a users emergency contact information
 - 5.2.2.3    Account Preference - stores a user's viewing preferences
-- 5.2.2.4    My Addresses - A place where users can store addresses that they feel safe at: this can be a friends house, or any other 
-             location. This data can be shown as an icon along the route map if they are walking near or by any of their addresses. 
+- 5.2.2.4    My Addresses - A place where users can store addresses that they feel safe at this can be a friend's house or any other location. This data can be shown as an icon along with the route map if they are walking near or by any of their addresses. 
 
 ### 5.2.3    Server CSC
 - 5.2.3.1     	Google Maps API - General map information. Customizable to the theme of our application
 - 5.2.3.2     	Current Location Module -  Updates constantly with a users current location and sends information to the front end for display
 - 5.2.3.3     	Walk Score and Crime o meter API - These APIs will be called when a user inputs their destination route to display how safe an 
                 area is and how much crime there is
-- 5.2.3.4     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a 
+- 5.2.3.4     	Emergency Call Module - This module will pull the number from the database and integrate with the user's Phone app to call a 
                 number of their choice if they feel unsafe
-- 5.2.3.5     	Places Module - This module takes information from from the Google Places API and stores them so that they can “pop up” along 
+- 5.2.3.5     	Places Module - This module takes information from the Google Places API and stores them so that they can “pop up” along 
                 a users route in case they have a specific location they want to stop at
-- 5.2.3.6     	Emergency Call Module - This module will pull the number from the database and integrate with the users Phone app to call a 
+- 5.2.3.6     	Emergency Call Module - This module will pull the number from the database and integrate with the user's Phone app to call a 
                 number of their choice if they feel unsafe
 
 ## 5.3     	Functional Requirements by CSC
@@ -229,11 +228,11 @@ The Database subsystem shall store user-specified safe spots upon account creati
 ### 5.3.6     	
 The Database subsystem shall store the unsafe locations detected through API responses.
 ### 5.3.7     	
-The Database subsystem shall store user current location when using the app.
+The Database subsystem shall store user's current location when using the app.
 ### 5.3.8     	
 The Server subsystem shall call on the Google Map API, the Crime-o-meter API, and the Walk Score API.
 ### 5.3.9      	
-The Server subsystem shall use Google Maps API to render a mapping of a users surroundings, including relevant streets and walking paths.
+The Server subsystem shall use Google Maps API to render a mapping of a user's surroundings, including relevant streets and walking paths.
 ### 5.3.10      	
 The Server subsystem shall use the Google Maps API to gather information about “places” (restaurants, gas stations, bars) that lie along a user's route.
 ### 5.3.11      	
@@ -241,11 +240,11 @@ The Server subsystem shall use the Google Maps API to allow a user to pick their
 ### 5.3.12      	
 The Server subsystem shall use the Google Maps Distance Matrix API to get data of the possible routes from a user's current location to their destination.
 ### 5.3.13      	
-The Server subsystem shall use the Crime-o-meter API when a user is initially inputting their destination, and is used to dictate whether there is a low/medium/high crime rate along the route.
+The Server subsystem shall use the Crime-o-meter API when a user is initially inputting their destination and is used to dictate whether there is a low/medium/high crime rate along the route.
 ### 5.3.14      	
 The Server subsystem shall use the Walk Score API to take in a user's current address, or location in longitude and latitude, to output a Walk Score and description of the area.
 ### 5.3.15      	
-The Server subsystem shall use the information from both the Crime-o-meter API and the Walk Score API. It will be combined and prioritized such that it can be presented to the user in a succinct and clean manner. 
+The Server subsystem shall use the information from both the Crime-o-meter API and the Walk Score API. It will be combined and prioritized such that it can be presented to the user in a succinct and clear manner. 
 ### 5.3.16      	
 The User Interface shall be displayed on mobile applications running on iOS or Android.
 ### 5.3.17      	
@@ -253,7 +252,7 @@ The User Interface shall ask a user for their desired phone number to contact in
 ### 5.3.18      	
 The User Interface shall present the user with a quiz upon registering to indicate whether or not they want to see data on police stations, open businesses, and crime rates, and addresses of safe locations along their route.
 ### 5.3.19      	
-The User Interface shall display a map from the Google Maps API to indicate a route from a users current location to their destination. 
+The User Interface shall display a map from the Google Maps API to indicate a route from a user's current location to their destination. 
 ### 5.3.20      	
 The User Interface shall provide information along the route about safety variables that allow the user to have more knowledge about their route.
 ### 5.3.21     	
@@ -263,7 +262,7 @@ The User Interface shall display an overview screen after the user inputs a dest
 ### 5.3.23   	
 The User Interface shall be coded in JavaScript, using React Native.
 ## 5.3.24      
-The User Interface shall indicate user defined safe spots on the map as markers to supply users with quick redirection.
+The User Interface shall indicate user-defined safe spots on the map as markers to supply users with quick redirection.
 
 ## 5.4 Performance Requirements by CSC
 ### 5.4.1     
@@ -302,7 +301,7 @@ The load time of the preferences page should take no more than 5 seconds
 
 ## 6 Architectural Design Document
 ## 6.1 Introduction
-This document provides the architectural setup for the software in the NiteLite app. The app provides information about safe walking routes for vulnerable groups through an interactive map. Users will have the capability to provide preferences for the routes generated and customize their route by navigating to safe places nearby.
+This document provides the architectural set up for the software in the NiteLite app. The app provides information about safe walking routes for vulnerable groups through an interactive map. Users will have the capability to provide preferences for the routes generated and customize their routes by navigating to safe places nearby.
 ### 6.1.1 System Objectives
 The application consists of a Firebase backend, utilizing Redux to manage application state and external APIs to track current location and route users to their final destination. Firebase will also store a user's safety preferences including addresses and types of locations that make them feel safe. These preferences will be used when returning route data which consists of information like a street's lighting level, open businesses along the route, and any crime reports that occurred recently near or on the route.
 
@@ -370,14 +369,14 @@ If you are a returning user, you will log in with your username and password.
 ![](images/sign_in_login.jpeg)
 
 ### 6.3.4.2 Setting up your preferences
-Setting your preferences allows the application to tailor your safest route based off of your preferences. The "What makes you feel safe when walking?" question will allow the app to prioritize routes with the most of what you have selected from "Open Businesses, Police Stations, Busy Sidewalks". We understand different users have different definitions of safety, and we hope to solve this problem by setting user preferences. The next question allows you to enter the addresses of places you define as safe zones. This can be a friends house, your college campus, or a gas station or late night diner that you are familiar with. When you select these addresses and you are walking on a route near those destinations, they will be highlighted on the map. The final question allows you to set up emergency contacts that can be called if you indicate you feel you are in danger while on your way to your destination. This can be 911, or a trusted friend or family member.
+Setting your preferences allows the application to tailor your safest route based off of your preferences. The "What makes you feel safe when walking?" question will allow the app to prioritize routes with the most of what you have selected from "Open Businesses, Police Stations, Busy Sidewalks". We understand different users have different definitions of safety, and we hope to solve this problem by setting user preferences. The next question allows you to enter the addresses of places you define as safe zones. This can be a friend's house, your college campus, or a gas station or late night diner that you are familiar with. When you select these addresses and you are walking on a route near those destinations, they will be highlighted on the map. The final question allows you to set up emergency contacts that can be called if you indicate you feel you are in danger while on your way to your destination. This can be 911, or a trusted friend or family member.
 ![](images/user_pref_mock.jpeg)
 
 ### 6.3.4.3 Mapping to a destination
-To map to a destination, click on the search bar and begin typing in a destination. This can be the name of a place, or an address. You can see the route and click "Start" to start receiving directions. 
+To map to a destination, click on the search bar and begin typing in a destination. This can be the name of a place or an address. You can see the route and click "Start" to start receiving directions. 
 
 ### 6.3.4.4 Interpreting the map information
-When you first input a destination, you will see a low/medium/high score of how safe a route is. This is an aggregate score based off of crime rates in that area. While on the way to your destination, there will be many icons that pop up along the route for additional information. An icon of a police officer indicates a police station. An icon of a business building indicates an open business. An icon of many people indicates there is a busy street. If you see a light bulb, it means that that area is well lit with streetlights. The directions at the top of the screen will show you where to go, which are synced with the map, which is constantly updated with your current location.
+When you first input a destination, you will see a low/medium/high score of how safe a route is. This is an aggregate score based on crime rates in that area. While on the way to your destination, there will be many icons that pop up along the route for additional information. An icon of a police officer indicates a police station. An icon of a business building indicates an open business. An icon of many people indicates there is a busy street. If you see a light bulb, it means that that area is well lit with streetlights. The directions at the top of the screen will show you where to go, which are synced with the map, which is constantly updated with your current location.
 
 ### 6.3.4.5 Updating your user preferences
 To update your preferences, click on the menu bar and "User Settings". Here you can update the settings you have set prior, they will be automatically saved. 
@@ -392,7 +391,7 @@ To "uninstall the software" you can remove the Github folder from your computer,
 
 ### 6.3.6 Troubleshooting
 ### 6.3.6.1 Unable to Login?
-Select the "Help" button at the bottom of the log in page. You will be prompted to enter your email used to create the account. You will receive an email to that account with your username and a link to reset your password.
+Select the "Help" button at the bottom of the login page. You will be prompted to enter your email used to create the account. You will receive an email to that account with your username and a link to reset your password.
 
 ### 6.3.6.2 Need to update your preferences?
 Click on the menu bar and select "user preferences". These are automatically saved and can be updated at any time. 
@@ -412,23 +411,25 @@ NiteLite will use Firebase to store user account information and safety preferen
 
 ### 6.4.1   Database Design ER Diagram
 ### 6.4.2   Database Access
-Firebase will be accessed using Redux incorporated into our React Native application. Using authentication, when a user creates a NiteLite account, their information and safety preferences will be stored in Firebase and if a user modifies their information, this database will be updated in real time.
+Firebase will be accessed using Redux, the popular state-management library, incorporated into our React Native application. Using authentication, when a user creates a NiteLite account, their information and safety preferences will be stored in Firebase and if a user modifies their information, this database will be updated in real time. The information contained in our Firebase store will connect to the client-side Redux central store accessible by the necessary UI components. 
 
-The safety database will be accessed by using MongoDB in conjunction with Redux to be used by our React app. When a user's origin and destination are selected, our server will query the database for crime, streetlight, and construction zone data along the calculated route. MongoDB's Realm database system will work with our Redux server to provide this information.
+The redux action, reducer, store pattern will be leveraged to maintain and update the redux client-side data store, consequently updating our Firebase store. As a high-level overview, our React Native UI component can reach out and subscribe to the data store receiving the relevant data needed as props. If the users want to update the data stored for their account, the component will dispatch an action (such as ADD_EMERGENCY_CONTACT or EDIT_SAFE_SPOT). These actions are passed to what is called a redux reducer, the gatekeeper to the central data store, which updates the store as needed. The pattern is outlined in the following diagram.
+
+The safety database will be accessed by using MongoDB in conjunction with Redux to be used by our React app. When a user's origin and destination are selected, our server will query the database for crime, streetlight, and construction zone data along the calculated route. MongoDB's Realm database system will work with our Redux data store to provide this information.
 ### 6.4.3   Database Security
 Firebase has many security measures already incorporated to protect sensitive user information and block individuals from being able to access another user's data. By using this established database service, we will not have to take any further measures to protect this information.
 
-The safety database will be protected from tampering and will not be modifiable by any users. The information provided is already publicly accessible, so there are no concerns about displaying crime, streetlight, or construction data to NiteLite users.
+The safety database will be protected from tampering and will not be modifiable by any users. The information provided is already publicly accessible, so there are no concerns about displaying crime, streetlights, or construction data to NiteLite users.
 
 ## 7 Detailed Design Specification
 ## 7.1       Introduction
-This document provides the detailed descriptions of each software component developed for the NiteLite mobile application. For each of our CSCs (React Front-End, Database, Server), details of their design and module structure will be described.
+This document provides detailed descriptions of each software component developed for the NiteLite mobile application. For each of our CSCs (React Front-End, Database, Server), details of their design and module structure will be described.
 
 ## 7.2       Detailed Design Description
 The following sections contain the descriptions of the details of the design of the NiteLite CSCI. The design is systematically described in terms of the CSCs for the project and the CSUs for each CSC.
 
 ### 7.2.1    React Front-End CSC Descriptions
-The React front-end will consist of an account setup flow, a map view home page that allows users to get directions, a navigation module that visually displays step-by-step directions, and an account preferences page to modify preferences. The information gathered during the account setup process will be modifiable by users on the account preferences page at any point after their initial account setup. (diagram to show this relationship here) 
+The React front-end will consist of an account setup flow, a map view home page that allows users to get directions, a navigation module that visually displays step-by-step directions, and an account-preferences page to modify preferences. The information gathered during the account setup process will be modifiable by users on the account-preferences page at any point after their initial account setup. (diagram to show this relationship here) 
 
 When a user inputs an origin and destination, this information will be used to display the safest walking directions in the navigation module. (diagram with this relationship)
 
@@ -437,17 +438,17 @@ When a user inputs an origin and destination, this information will be used to d
 ### 7.2.1.1  Account Setup Module
 This module will be displayed when a user first uses the application. It will prompt the user for information such as phone number, safety preferences, emergency contacts, and safe spot addresses. Emergency contacts and safe spots will then be saved as they are entered.
 ### 7.2.1.2  Map View Module
-This 'Map' module will display an interactive map interface centered at the users current location using the Google Maps API. An overlayed 'MapModal' component will prompt the user for origin and destination locations using the 'ModalSearchBar' component. When the directions are returned from the Google Maps Directions API, a birds-eye-view route will be overlayed on top of the map.
+This 'Map' module will display an interactive map interface centered at the user's current location using the Google Maps API. An overlayed 'MapModal' component will prompt the user for origin and destination locations using the 'ModalSearchBar' component. When the directions are returned from the Google Maps Directions API, a birds-eye-view route will be overlayed on top of the map.
 ### 7.2.1.3  Map Navigation Module
 The 'MapDirections' component will provide a list of step-by-step directions to route the user from their inputted origin to their destination. By utilizing the react-native-maps package and MapBox, a visual route will be produced. The map will also contain markers for a user's inputted safe spots, open businesses along their route, and the walk score of streets around them.
 ### 7.2.1.3  Account Preferences Module
-The account preferences module is populated with the phone number associated with the user's NiteLite account, emergency contacts, safe spot addresses, and safety preferences gathered during account setup. Each of these fields are modifiable by the user on the account preferences page and changes made will be reflected in the Firebase server.
+The account preferences module is populated with the phone number associated with the user's NiteLite account, emergency contacts, safe spot addresses, and safety preferences gathered during account setup. Each of these fields are modifiable by the user on the account-preferences page and changes made will be reflected in the Firebase server.
 
 ### 7.2.2    Server CSC Descriptions
 !! Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) !!
 
 ### 7.2.2.1  Map Directions Module
-The directions module will make a call to the Google Maps Directions API given a user inputted origin and destination. The list of routes returned along with walk score data about the route will be used to return the safest walking route. A List of step-by-step directions will then be returned by this module to be displayed to the user.
+The directions module will make a call to the Google Maps Directions API given a user inputted origin and destination. The list of routes returned along with walk score data about the route will be used to return the safest walking route. A list of step-by-step directions will then be returned by this module to be displayed to the user.
 ### 7.2.2.2  Walk Score Module
 This module will query the Walk Score API given latitude and longitude coordinates. A score from 0-100 will be returned to indicate the walkability and safety of the specified location.
 ### 7.2.2.3  Emergency Call Module
