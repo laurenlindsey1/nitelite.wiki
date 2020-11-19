@@ -410,6 +410,8 @@ If you're still having trouble with using our app, feel free to contact a member
 NiteLite will use Firebase to store user account information and safety preferences. When a user creates a NiteLite account, their information will be passed to Firebase where it will be able to be changed by the user at any time. The database used for the safety aspects of the application includes crime, streetlight location, and construction zone data. Given a user's origin and destination locations, the database will be queried in order to provide information for NiteLite users about the safety of their route. This information will then be displayed on the map navigation page when a user selects a route.
 
 ### 6.4.1   Database Design ER Diagram
+[Firebase ERD (ChenNotation)](https://imgur.com/zT2AcQY)
+
 ### 6.4.2   Database Access
 Firebase will be accessed using Redux, the popular state-management library, incorporated into our React Native application. Using authentication, when a user creates a NiteLite account, their information and safety preferences will be stored in Firebase and if a user modifies their information, this database will be updated in real-time. The information contained in our Firebase store will connect to the client-side Redux central store accessible by the necessary UI components. 
 
