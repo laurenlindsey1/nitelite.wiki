@@ -433,11 +433,10 @@ This document provides detailed descriptions of each software component develope
 The following sections contain the descriptions of the details of the design of the NiteLite CSCI. The design is systematically described in terms of the CSCs for the project and the CSUs for each CSC.
 
 ### 7.2.1    React Front-End CSC Descriptions
-The React front-end will consist of an account setup flow, a map view home page that allows users to get directions, a navigation module that visually displays step-by-step directions, and an account-preferences page to modify preferences. The information gathered during the account setup process will be modifiable by users on the account-preferences page at any point after their initial account setup. (diagram to show this relationship here) 
+The React front-end will consist of an account setup flow, a map view home page that allows users to get directions, a navigation module that visually displays step-by-step directions, and an account-preferences page to modify preferences. The information gathered during the account setup process will be modifiable by users on the account-preferences page at any point after their initial account setup. 
 
-When a user inputs an origin and destination, this information will be used to display the safest walking directions in the navigation module. (diagram with this relationship)
+When a user inputs an origin and destination, this information will be used to display the safest walking directions in the navigation module.
 
-!! Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) !!
 
 ### 7.2.1.1  Account Setup Module
 This module will be displayed when a user first uses the application. It will prompt the user for information such as phone number, safety preferences, emergency contacts, and safe spot addresses. Emergency contacts and safe spots will then be saved as they are entered.
@@ -449,7 +448,6 @@ The 'MapDirections' component will provide a list of step-by-step directions to 
 The account preferences module is populated with the phone number associated with the user's NiteLite account, emergency contacts, safe spot addresses, and safety preferences gathered during account setup. Each of these fields are modifiable by the user on the account-preferences page and changes made will be reflected in the Firebase server.
 
 ### 7.2.2    Server CSC Descriptions
-!! Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) !!
 
 ### 7.2.2.1  Map Directions Module
 The directions module will make a call to the Google Maps Directions API given a user inputted origin and destination. The list of routes returned along with walk score data about the route will be used to return the safest walking route. A list of step-by-step directions will then be returned by this module to be displayed to the user.
@@ -458,15 +456,6 @@ This module will query the Walk Score API given latitude and longitude coordinat
 ### 7.2.2.3  Emergency Call Module
 This module will enable the NiteLite application to place calls to user-specified emergency contacts or emergency services. It will utilize the user's mobile phone calling capabilities to make calls directly from our map interface.
 
-## 7.3       Database CSU Design Description
-!! Put lots of UML diagrams here!! (Class diagrams, state diagrams, etc.) !!
-
-### 7.3.1    User Information Module
-### 7.3.2    Emergency Contacts Module
-### 7.3.2    Safe Spots Module
-### 7.3.2    Account Preferences Module
-
-## 7.4       Detailed Interface Descriptions
 ## 10 Testing
 ## 11 Lessons Learned
 ## 12 Document History
