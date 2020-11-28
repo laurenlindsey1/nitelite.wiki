@@ -81,11 +81,4 @@ Team status updates, given bi-weekly starting with Week 6.
 - general: fixing small bugs on various screens
 
 ## Week 14
-### Accomplishments since last report
-- TODO
-
-### Scheduled tasks to be done by next report
-- TODO
-
-### Noteworthy risks, concerns, or problems
-- TODO
+Update given in our Alpha Beta Presentation!
