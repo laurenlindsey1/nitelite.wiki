@@ -81,4 +81,15 @@ Team status updates, given bi-weekly starting with Week 6.
 - general: fixing small bugs on various screens
 
 ## Week 14
-Update given in our Alpha Beta Presentation!
+### Accomplishments since last report
+- User database, design, and map integration all came together
+- Prioritized which tasks we want done by the end of the semester
+- Emergency Contact calling
+
+### Scheduled tasks to be done by next report
+- MongoDB SDK for streetlights and crimes and integrate in with app
+- Store recent destinations and display on search page
+- Map/route styling + adding more graphics
+
+### Noteworthy risks, concerns, or problems
+- Google Maps directions vs. information on a live map
