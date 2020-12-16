@@ -215,54 +215,38 @@ Document Definitions
                 number of their choice if they feel unsafe
 
 ## 5.3     	Functional Requirements by CSC
-### 5.3.1     	
-The Database subsystem shall be stored in Google Firebase.
-### 5.3.2     	
-The Database subsystem shall use JavaScript.
-### 5.3.3     	
-The Database subsystem shall store the data indicated from the user sign up quiz in the fire store.
-### 5.3.4     	
-The database subsystem shall utilize Redux to store the current state of the application and application UI. 
-### 5.3.5     	
-The Database subsystem shall store user-specified safe spots upon account creation.
-### 5.3.6     	
-The Database subsystem shall store the unsafe locations detected through API responses.
-### 5.3.7     	
-The Database subsystem shall store user's current location when using the app.
-### 5.3.8     	
-The Server subsystem shall call on the Google Map API, the Crime-o-meter API, and the Walk Score API.
-### 5.3.9      	
-The Server subsystem shall use Google Maps API to render a mapping of a user's surroundings, including relevant streets and walking paths.
-### 5.3.10      	
-The Server subsystem shall use the Google Maps API to gather information about “places” (restaurants, gas stations, bars) that lie along a user's route.
-### 5.3.11      	
-The Server subsystem shall use the Google Maps API to allow a user to pick their preference of map view from Default, Satellite, or Terrain.
-### 5.3.12      	
-The Server subsystem shall use the Google Maps Distance Matrix API to get data of the possible routes from a user's current location to their destination.
-### 5.3.13      	
-The Server subsystem shall use the Crime-o-meter API when a user is initially inputting their destination and is used to dictate whether there is a low/medium/high crime rate along the route.
-### 5.3.14      	
-The Server subsystem shall use the Walk Score API to take in a user's current address, or location in longitude and latitude, to output a Walk Score and description of the area.
-### 5.3.15      	
-The Server subsystem shall use the information from both the Crime-o-meter API and the Walk Score API. It will be combined and prioritized such that it can be presented to the user in a succinct and clear manner. 
-### 5.3.16      	
-The User Interface shall be displayed on mobile applications running on iOS or Android.
-### 5.3.17      	
-The User Interface shall ask a user for their desired phone number to contact in case of emergency.
-### 5.3.18      	
-The User Interface shall present the user with a quiz upon registering to indicate whether or not they want to see data on police stations, open businesses, and crime rates, and addresses of safe locations along their route.
-### 5.3.19      	
-The User Interface shall display a map from the Google Maps API to indicate a route from a user's current location to their destination. 
-### 5.3.20      	
-The User Interface shall provide information along the route about safety variables that allow the user to have more knowledge about their route.
-### 5.3.21     	
-The User Interface shall give direction information at the top of the screen, indicating where a user needs to turn next to get to their destination.
-### 5.3.22      	
-The User Interface shall display an overview screen after the user inputs a destination, where they can see a map of their walking path, large gatherings of people, and the level of crime along the path.
-### 5.3.23   	
-The User Interface shall be coded in JavaScript, using React Native.
-## 5.3.24      
-The User Interface shall indicate user-defined safe spots on the map as markers to supply users with quick redirection.
+### 5.3.1 React Front-End Requirements
+- 5.3.1.1 The User Interface shall be displayed on mobile applications running on iOS or Android.
+- 5.3.1.2 The User Interface shall ask a user for their desired phone number to contact in case of emergency.
+- 5.3.1.3 The User Interface shall present the user with a quiz upon registering to indicate whether or not they want to see data on police stations, open businesses, and crime rates, and addresses of safe locations along their route.
+- 5.3.1.4 The User Interface shall display a map from the Google Maps API to indicate a route from a user's current location to their destination. 
+- 5.3.1.5 The User Interface shall provide information along the route about safety variables that allow the user to have more knowledge about their route.
+- 5.3.1.6 The User Interface shall give direction information at the top of the screen, indicating where a user needs to turn next to get to their destination.
+- 5.3.1.7 The User Interface shall display an overview screen after the user inputs a destination, where they can see a map of their walking path, large gatherings of people, and the level of crime along the path.
+- 5.3.1.8 The User Interface shall be coded in JavaScript, using React Native.
+- 5.3.1.9 The User Interface shall indicate user-defined safe spots on the map as markers to supply users with quick redirection.
+
+### 5.3.2 Database Requirements
+- 5.3.2.1 The Database subsystem shall be stored in Google Firebase.
+- 5.3.2.2 The Database subsystem shall use JavaScript.
+- 5.3.2.3 The Database subsystem shall store the data indicated from the user sign up quiz in the fire store.
+- 5.3.2.4 The Database subsystem shall utilize Redux to store the current state of the application and application UI. 
+- 5.3.2.5 The Database subsystem shall store user-specified safe spots upon account creation (gathered through account setup form).
+- 5.3.2.6 The Database subsystem shall store the unsafe locations detected through API responses.
+- 5.3.2.7 The Database subsystem shall store user's current location when using the app.
+
+### 5.3.3 Server Requirements
+- 5.3.3.1 The Server subsystem shall call on the Google Map API.
+- 5.3.3.2 The Server subsystem shall call on the Crime-o-meter API.
+- 5.3.3.3 The Server subsystem shall call on the Walk Score API.
+- 5.3.3.4 The Server subsystem shall use Google Maps API to render a mapping of a user's surroundings, including nearby streets and walking paths.
+- 5.3.3.5 The Server subsystem shall use the Google Maps API to gather information about “places” (restaurants, gas stations, bars) that lie along a user's route.
+- 5.3.3.6 The Server subsystem shall use the Google Maps API to allow a user to pick their preference of map view from Default, Satellite, or Terrain.
+- 5.3.3.7 The Server subsystem shall use the Google Maps Distance Matrix API to get data of the possible routes from a user's current location to their destination.
+- 5.3.3.8 The Server subsystem shall use the Crime-o-meter API when a user is initially inputting their destination and is used to dictate whether there is a low/medium/high crime rate along the route.
+- 5.3.3.9 The Server subsystem shall use the Walk Score API to take in a user's current address, or location in longitude and latitude, to output a Walk Score and description of the area.
+- 5.3.3.10 The Server subsystem shall use the information from both the Crime-o-meter API and the Walk Score API. It will be combined and prioritized such that it can be presented to the user in a succinct and clear manner. 
+
 
 ## 5.4 Performance Requirements by CSC
 ### 5.4.1     
