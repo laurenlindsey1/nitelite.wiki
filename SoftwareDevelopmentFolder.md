@@ -258,7 +258,7 @@ When users search for a route their current location, walking destination, and s
 ## 6.3 Preliminary User Manual
 
 ### 6.3.1 Installing the software
-To install the software, close the React app Github repository on your computer. Install the Expo app on your mobile device. 
+To install the software, clone the React app Github repository on your computer. Install the Expo app on your mobile device. 
 
 ### 6.3.2 Start the software execution
 To start the software, navigate to the folder where the Github repository has been cloned. Run `npm start` or `expo start`. Expo will open up a tab in an internet browser window with a QR Code. Scan the QR code with your mobile device. The Expo app will open with the most recent version of the application.
