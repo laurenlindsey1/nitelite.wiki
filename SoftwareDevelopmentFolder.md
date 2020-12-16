@@ -23,7 +23,7 @@ This project is a good fit for our team since members have prior knowledge in AP
 ## 2 Proposal Document and Presentation Slides
 ### 2.1 Proposal Document
 [View the proposal document here.](https://github.com/laurenlindsey1/nitelite/blob/master/project_proposal/project_proposal.md)
-### Presentation Slides
+### 2.2 Presentation Slides
 [View the presentation slides here.](https://github.com/laurenlindsey1/nitelite/blob/master/project_proposal/NiteLite.pdf)
 
 ## 4 Software Development Plan
