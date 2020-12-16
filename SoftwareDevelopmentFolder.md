@@ -2,109 +2,30 @@
 NiteLite: Safety Information Along Walking Routes Application
 
 ## Table of Contents
-* Project Status Sheets
-* 1.0  Preliminary Project Proposal Document
-* 2.0  Proposal Document and Presentation Slides
+* [Project Status Sheets](#Project-Status-Sheets)
+* [1  Preliminary Project Proposal Document](#1-Preliminary-Project-Proposal-Document)
+* [2  Proposal Document and Presentation Slides](#2-Proposal-Document-and-Presentation-Slides)
 * [4  Software Development Plan](#4-Software-Development-Plan)
-* 4.1  Plan Introduction
-    * 4.1.1 Project Deliverables
-* 4.2      Project Resources
-    * 4.2.1    Hardware Resources
-    * 4.2.2    Software Resources
-* 4.3      Project Organization
-* 4.4      Project Schedule
-    * 4.4.1    PERT / GANTT Chart
-    * 4.4.2    Task / Resource Table
 * [5  Requirements Specification](#5-Requirements-Specification)
-* 5.1      Introduction
-* 5.2.     CSCI Component Breakdown
-* 5.3      Functional Requirements by CSC
-    * 5.3.1    Functional Requirement 1
-    *   .
-    *   .
-    *   .
-    * 5.3.n    Functional Requirement n
-* 5.4      Performance Requirements by CSC
-    * 5.4.1    Performance Requirement 1
-    *   .
-    *   .
-    *   .
-    * 5.4.n    Performance Requirement n
-* 5.5      Project Environment Requirements
-    * 5.5.1    Development Environment Requirements
-    * 5.5.2    Execution Environment Requirements
 * [6  Architectural Design Document](#6-Architectural-Design-Document)
-* 6.1.     Introduction
-    * 6.1.1    System Objectives
-    * 6.1.2    Hardware, Software, and Human Interfaces
-* 6.2.     CSCI Descriptions
-    * 6.2.1    Concept of Execution
-    * 6.2.2    Interface Design
-        * 6.2.2.1  Interface Identification and Diagrams
-        * 6.2.2.2  Project Interactions
-* 6.3      Preliminary User Manual
-    * 6.3.1 Installing the software
-    * 6.3.2 Start the software 
-    * 6.3.3 Stop the software
-    * 6.3.4 Using the software
-        * 6.3.4.1 Logging in for the first time
-        * 6.3.4.2 Setting up your preferences
-        * 6.3.4.3 Mapping to a destination
-        * 6.3.4.4 Interpreting the map information
-        * 6.3.4.5 Updating your user preferences
-        * 6.3.4.6 Changing your destination
-    * 6.3.5 Uninstalling the software
-    * 6.3.6 Troubleshooting
-        * 6.3.6.1 Unable to Login?
-        * 6.3.6.2 Need to update your preferences?
-        * 6.3.6.3 Feel unsafe and need to call for help?
-        * 6.3.6.4 Other
 * [7  Detailed Design Specification](#7-Detailed-Design-Specification)
-* 7.1      Introduction
-* 7.2      Detailed Design Description
-    * 7.2.1    CSC 1 Descriptions
-        * 7.2.1.1  CSU 1 Description
-        *    .
-        *    .
-        *    .
-        * 7.2.1.n  CSU n Description
-    * 7.2.m    CSC m Descriptions
-        * 7.2.m.1  CSU 1 Description
-        *    .
-        *    .
-        *    .
-        * 7.2.m.n  CSU n Description
-* 7.3      Database CSU Design Description (if applicable)
-    * 7.3.1    CSU 1 Description
-    *    .
-    *    .
-    *    .
-    * 7.3.n    CSU n Description
-* 7.4      Detailed Interface Descriptions
-* 10.0  Testing
-* 10.1      Unit Test Plan
-    * 10.1.1    Unit Test Descriptions
-        * 10.1.1.1  Unit Test 1
-        *    .
-        *    .
-        *    .
-        * 10.1.1.n  Unit Test n
-    * 10.1.2    Unit Test Requirements Trace
-* 10.2      Integration Test Plan
-    * 10.2.1    Integration Test Descriptions
-        * 10.2.1.1  Integration Test 1
-        *  .
-        *  .
-        *  .
-        * 10.2.1.n  Integration Test n
-    * 10.2.2    Integration Test Requirements Trace
-* 11.0  Lessons Learned
-* 12.0  Document History
-* 13.0  Reviewer/Auditor Comments
-* 14.0  Notes
+
+## Project Status Sheets
+[View our bi-weekly status updates here.](https://github.com/laurenlindsey1/nitelite/wiki/StatusUpdates)
 
 ## 1 Preliminary Project Proposal Document
+### 1.1 Project Description
+NiteLite will be a mobile application built using React Native to be compatible with multiple mobile OS’. NiteLite aims to provide vulnerable users with the safest route from point A to point B. This is similar to existing mapping applications, but this app will focus on routing users to the “safest routes.” Safe routes are defined by a number of factors such as foot traffic, crime rate, light, open establishments, and more. The use of existing mapping APIs and crime rate data will be implemented to find the safest routes. The end users will be anyone who travels by foot in an unknown or unsafe location. More specifically, this app will be designed for vulnerable groups such as women and children.
+
+### 1.2 Project Justification
+This project is a good fit for our team since members have prior knowledge in API integration, backend development, and React Native. All the members do not know React and not all of us have in-depth knowledge of the backend of large scale applications, so we will be able to learn from one another throughout this process. We have many ideas for additional features, so we will aim for a Minimum Viable Product and if time permits, we will implement additional features. Currently, ideas for other features include the ability to call the police or an emergency contact if the user feels unsafe, allow the user to report safe or unsafe paths (similar to Waze, where users can alert other users of suspicious activity in real time), and other resources to help users feel safe on their way to their destination. There are many APIs where we will be able to access global maps with street view and we are currently researching APIs that will indicate lighting or foot traffic during times where people feel most unsafe - at night. The ability to find a nearby gas station or police station should be fairly simple through integrating the Google Maps API. We find this project to be essential since we are all college-age women and have all experienced the dangers of walking home in either an unfamiliar neighborhood or at night. This app is especially useful to users who may be new to certain cities and do not have the prior knowledge of safe walking routes. After a brief period of market research, we discovered that this concept has been explored in projects prior, but there is no existing solution for the public to download. In addition, Google has also mentioned that they are looking into providing safer routes with Google Maps, thus proving the demand for this product.
+
 ## 2 Proposal Document and Presentation Slides
+### 2.1 Proposal Document
+[View the proposal document here.](https://github.com/laurenlindsey1/nitelite/blob/master/project_proposal/project_proposal.md)
+### Presentation Slides
+[View the presentation slides here.](https://github.com/laurenlindsey1/nitelite/blob/master/project_proposal/NiteLite.pdf)
+
 ## 4 Software Development Plan
 ### 4.1 Plan Introduction
 The NiteLite mobile application is a React Native based phone app, consisting of a map interaction and routing instructions which will provide users with information to make them feel safer while traveling their chosen routes. To do so, we will need to build a mobile application using React Native, store user data in Firebase, integrate the Google Maps API to provide a map interface and walking directions, and gather crime and walkability information to calculate the safest route for users. In addition, we will need to design a safety preference form for users creating NiteLite accounts to specify what they look for on a safe route. We will also allow users to store emergency contact information directly in the app.
@@ -439,10 +360,3 @@ The directions module will make a call to the Google Maps Directions API given a
 This module will query the Walk Score API given latitude and longitude coordinates. A score from 0-100 will be returned to indicate the walkability and safety of the specified location.
 ### 7.2.2.3  Emergency Call Module
 This module will enable the NiteLite application to place calls to user-specified emergency contacts or emergency services. It will utilize the user's mobile phone calling capabilities to make calls directly from our map interface.
-
-## 10 Testing
-## 11 Lessons Learned
-## 12 Document History
-## 13 Reviewer/Auditor Comments
-## 14 Notes
-
